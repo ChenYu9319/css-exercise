@@ -1,0 +1,18 @@
+.p{
+    font-size: 16px;
+}
+#special{
+    color: red;
+    text-decoration:underline;
+}
+.highlight{
+    background-color: yellow;
+    color: black;
+    font-weight: bolder;
+}
+.container{
+    width: auto;
+    height: auto;
+    background-color: lightblue;
+    margin: auto;
+        }

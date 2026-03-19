@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Box Model Demonstration</title>
+        <style>
+            .content-box {
+                width: 300px;
+                height: 200px;
+                padding: 20px;
+                border: 5px solid blue;
+                background-color: lightblue;
+                box-sizing: content-box;
+            }
+            .border-box {
+                width: 300px;
+                height: 200px;
+                padding: 20px;
+                border: 5px solid blue;
+                background-color: lightblue;
+                box-sizing: border-box;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content-box">
+            <h3>Content-Box</h3>
+            <p>Formerly a Synchronist at Startorch Academy, she became a digital ghost after overclocking to resonate with the Exostrider.</p>
+        </div>
+        <br /><br />
+        <div class="border-box">
+            <h3>Border-Box</h3>
+            <p>She utilizes a mech for basic attacks and can fly for limited distances, aiding in exploration.</p>
+        </div>
+    </body>
+</html>
